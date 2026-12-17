@@ -98,3 +98,17 @@ khan-ai-team/
 Made with ❤️ in Jessore, Bangladesh 🇧🇩
 
 </div>
+
+---
+
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_the_Live_Site-2ea44f?style=for-the-badge)](https://holleshakilkhan-bit.github.io/khan-ai-team/)
+
+**👉 [Open the live demo: holleshakilkhan-bit.github.io/khan-ai-team](https://holleshakilkhan-bit.github.io/khan-ai-team/)**
+
+## 📸 Screenshot
+
+[![Khan AI Team live site screenshot](https://api.microlink.io/?url=https%3A%2F%2Fholleshakilkhan-bit.github.io%2Fkhan-ai-team%2F&screenshot=true&meta=false&embed=screenshot.url)](https://holleshakilkhan-bit.github.io/khan-ai-team/)
+
+*Live screenshot of [holleshakilkhan-bit.github.io/khan-ai-team](https://holleshakilkhan-bit.github.io/khan-ai-team/) — click the image to open the live demo.*
